@@ -5,6 +5,7 @@
 ```
 pip3 install cs50
 ```
+> **Note**: If you are using Windows, you may need to use `pip` instead of `pip3`.
 
 ## Usage
 
